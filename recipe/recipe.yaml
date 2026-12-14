@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: jupyterlab_autoversion
-  version: "0.4.0"
+  version: "0.5.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,10 +10,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: f8260e3fb58d9c4166d4c45a32a9cd8f792f0ed968be7c9c0fa9b887d0933032
+  sha256: 54febe7c987880adbe84be74d9c509def1cd3ab770cce4f08f32fa1b690151d8
 
 build:
-  number: 2
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv
 
